@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    
+    <header>
+        <h1>Public API Playground</h1>
+        <p>Explore data from various public APIs in one place.</p>
+    </header>
+
+    <main class="container">
+        <!-- Dog Finder Card -->
+        <section class="card" id="dog-finder">
+            <div class="card-header">
+                <h2>🐶 Dog Finder</h2>
+            </div>
+            <div class="card-content" id="dog-display">
+                <div class="placeholder">Click "Get Dog" to see a furry friend!</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-dog-btn" class="btn primary">Get Dog</button>
+                <div id="dog-extra-btns" class="hidden">
+                    <button id="copy-dog-url-btn" class="btn secondary">Copy Image URL</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cocktail Mixer Card -->
+        <section class="card" id="cocktail-mixer">
+            <div class="card-header">
+                <h2>🍹 Cocktail Mixer</h2>
+            </div>
+            <div class="card-content" id="cocktail-display">
+                <div class="placeholder">Discover a random cocktail recipe!</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-cocktail-btn" class="btn primary">Mix a Cocktail</button>
+            </div>
+        </section>
+
+        <!-- Random User Card -->
+        <section class="card" id="random-user">
+            <div class="card-header">
+                <h2>👤 Random User</h2>
+            </div>
+            <div class="card-content" id="user-display">
+                <div class="placeholder">Find a random person!</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-user-btn" class="btn primary">Get User</button>
+            </div>
+        </section>
+
+        </section>
+
+        <!-- Advice Card -->
+        <section class="card" id="advice-generator">
+            <div class="card-header">
+                <h2>💡 Random Advice</h2>
+            </div>
+            <div class="card-content" id="advice-display">
+                <div class="placeholder">Need some wisdom?</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-advice-btn" class="btn primary">Get Advice</button>
+            </div>
+        </section>
+
+        <!-- Trivia Quiz Card -->
+        <section class="card" id="trivia-quiz">
+            <div class="card-header">
+                <h2>🧠 Trivia Quiz</h2>
+            </div>
+            <div class="card-content" id="trivia-display">
+                <div class="placeholder">Test your knowledge!</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-trivia-btn" class="btn primary">New Question</button>
+            </div>
+        </section>
+
+        <!-- Pokemon Card -->
+        <section class="card" id="pokemon-explorer">
+            <div class="card-header">
+                <h2>⚡ Pokemon Explorer</h2>
+            </div>
+            <div class="card-content" id="pokemon-display">
+                <div class="placeholder">Discover a random Pokemon!</div>
+            </div>
+            <div class="card-actions">
+                <button id="get-pokemon-btn" class="btn primary">Catch Pokemon</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ for API enthusiasts.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
